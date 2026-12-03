@@ -25,18 +25,8 @@
       "templateFormat": "csv",
       "enabledIn": { "upload": true, "filters": true }
     },
-    "DTC": {
-      "labelKey": "categories.DTC.label",
-      "templateFormat": "csv",
-      "enabledIn": { "upload": true, "filters": true }
-    },
     "DTS": {
       "labelKey": "categories.DTS.label",
-      "templateFormat": "csv",
-      "enabledIn": { "upload": true, "filters": true }
-    },
-    "DTSC": {
-      "labelKey": "categories.DTSC.label",
       "templateFormat": "csv",
       "enabledIn": { "upload": true, "filters": true }
     }
@@ -51,9 +41,7 @@
     "categories": {
       "DS": { "format": "csv", "name": "Satellitare", "fileName": "DS_template.csv" },
       "DT": { "format": "csv", "name": "Terrestre", "fileName": "DT_template.csv" },
-      "DTC": { "format": "csv", "name": "Terrestre via cavo", "fileName": "DTC_template.csv" },
-      "DTS": { "format": "csv", "name": "Terrestre e Satellitare", "fileName": "DTS_template.csv" },
-      "DTSC": { "format": "csv", "name": "Terrestre, Satellitare e via cavo", "fileName": "DTSC_template.csv" }
+      "DTS": { "format": "csv", "name": "Terrestre e Satellitare", "fileName": "DTS_template.csv" }
     }
   },
   "ui": {
