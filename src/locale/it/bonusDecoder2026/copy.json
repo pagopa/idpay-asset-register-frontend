@@ -21,9 +21,7 @@
   "categories": {
     "DS": { "label": "Satellitare" },
     "DT": { "label": "Terrestre" },
-    "DTC": { "label": "Terrestre via cavo" },
-    "DTS": { "label": "Terrestre e Satellitare" },
-    "DTSC": { "label": "Terrestre, Satellitare e via cavo" }
+    "DTS": { "label": "Terrestre e Satellitare" }
   },
   "tables": {
     "products": {
