@@ -35,7 +35,7 @@
     "formats": {
       "csv": {
         "headers": ["Codice GTIN/EAN", "Codice Prodotto", "Categoria", "Marca", "Modello", "Scart", "Connessione IP", "Scheda tecnica"],
-        "fields": ["GTIN123ABC4567", "SKU98765", "{{category}}", "MarcaEsempio", "ModelloX100","Sì", "LAN e WI-FI", "https://www.example.com"]
+        "fields": ["GTIN123ABC4567", "SKU98765", "{{category}}", "MarcaEsempio", "ModelloX100","Sì", "LAN e WI-FI", "www.example.com"]
       }
     },
     "categories": {
